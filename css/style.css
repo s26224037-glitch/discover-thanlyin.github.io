@@ -691,3 +691,24 @@ body {
     display: block;
     margin: 25px auto;
 }
+#footer ul.navigation {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    align-items: center;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+#footer ul.navigation li {
+    display: inline-block;
+    margin: 0;
+    padding: 0;
+}
+
+#footer ul.navigation li a {
+    display: block;
+    white-space: nowrap;
+    text-decoration: none;
+}
